@@ -1,0 +1,6 @@
+{
+  "name": "SoftLand",
+  "description": "SoftLand — Modern App & Software Landing Page built with React, featuring a Soft Lavender, Sky Blue, and Light Mint palette.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
